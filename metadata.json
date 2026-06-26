@@ -1,0 +1,6 @@
+{
+  "name": "F-TEC Institute",
+  "description": "AI-Powered Institute Management, LMS & Placement Portal for F-TEC Institute Kamla Nagar",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
